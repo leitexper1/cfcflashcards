@@ -140,13 +140,8 @@
     "updated": "2026-11-14 22:41:41"
   },
   {
-    "path": "csv/ELECTRO_moteurs.csv",
-    "count": 3,
-    "updated": "2026-11-15 00:48:46"
-  },
-  {
-    "path": "csv/FET_12Moteurs_AC.csv",
+    "path": "csv/FET_12Moteurs_ACChap12.csv",
     "count": 5,
-    "updated": "2026-12-27 07:49:05"
+    "updated": "2026-12-27 08:06:55"
   }
 ]
